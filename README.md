@@ -4,6 +4,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 First, run the development server:
 
+$git clone https://github.com/Yupsecous/gnoXchange
 ```bash
 npm run dev
 # or
